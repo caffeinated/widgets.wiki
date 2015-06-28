@@ -51,4 +51,4 @@ public function __construct(\App\Repositories\Example $example)
 
 Using Parameters
 ----------------
-Widget's can be optionally passed any number of parameters that you may use within your widget instance. We'll go into more detail about this in [Calling Widgets](Calling-Widgets).
+Widget's can be optionally passed any number of parameters that you may use within your widget instance. We'll go into more detail about this in [Calling Widgets](Calling-Widgets#passing-parameters).
