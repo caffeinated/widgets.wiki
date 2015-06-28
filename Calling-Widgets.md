@@ -1,12 +1,12 @@
 Now that you have your widget class created, all that is left to do is calling it! This is simple through Blade and Twig (if you're making use of the Caffeinated Sapling Package):
 
 ### Blade
-```html
+```php
 {!! Widget::HelloWorld() !!}
 ```
 
 ### Twig
-```html
+```php
 {{ widget_hello_world() }}
 ```
 
@@ -15,11 +15,11 @@ Passing Parameters
 As mentioned in [Creating Widgets](Creating-Widgets), you may pass any number of additional parameters to your widget instance. Simply pass them through in a key-value array:
 
 ### Blade
-```html
+```php
 {!! Widget::HelloWorld(['lorem' => 'ipsum']) !!}
 ```
 
-### Twig
+### php
 ```html
 {{ widget_hello_world({'lorem': 'ipsum'}) }}
 ```
