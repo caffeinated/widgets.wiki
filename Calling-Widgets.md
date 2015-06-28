@@ -20,6 +20,8 @@ As mentioned in [Creating Widgets](Creating-Widgets), you may pass any number of
 ```
 
 ### Twig
+```html
 {{ widget_hello_world({'lorem': 'ipsum'}) }}
+```
 
 Every passed parameter is then available within your widget class as `$this->$key`. To the above example would yield `$this->lorem` with a value of `ipsum`.
