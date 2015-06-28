@@ -19,8 +19,8 @@ As mentioned in [Creating Widgets](Creating-Widgets), you may pass any number of
 {!! Widget::HelloWorld(['lorem' => 'ipsum']) !!}
 ```
 
-### php
-```html
+### Twig
+```php
 {{ widget_hello_world({'lorem': 'ipsum'}) }}
 ```
 
